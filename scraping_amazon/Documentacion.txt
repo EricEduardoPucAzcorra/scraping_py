@@ -1,0 +1,6 @@
+- Para usar este Script es necesario haber instalador el drive de ChromeDrive
+- Es importante mencionar que el script cumple la funcionalidad de scraping, pero tiene que iniciar con un paginador, entoces es importante que el cuando realice el scraping encuentre el paginador de amazon.
+- Es un ejecutable. tiene que ingresar los datos correctos, url, numero de pagina, nombres de archivos finales.
+- Cabe mencionar que al realizar el scraping la pantalla del navegador debe estar abierto para lograr asi la captura de datos y contenido.
+- De igual forma tener en cuenta que Amazon usa plantilla personalizadas, me refiero a que el contenido no siempre tiene la misma estructura entoces el script cumple la tarea de capturar datos pero si no encuentra la informacion entoces no podra hacer la captura de esa informacion.
+- Se adapto el script para ser lo mas inteligente posible para navegar en la web de Amazon.

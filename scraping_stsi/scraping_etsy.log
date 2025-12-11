@@ -1,0 +1,76 @@
+2025-12-06 00:52:59,869 - INFO - Raspando página 1 de 1: https://www.etsy.com/mx/search?q=playeras&ref=search_bar&page=1
+2025-12-06 00:53:09,501 - INFO - Encontrados 64 productos en la página.
+2025-12-06 00:53:22,869 - INFO - Intentando búsqueda interactiva para: Black Plain No Print
+2025-12-06 00:53:33,148 - INFO - Variantes procesadas: 14 (interactivas: 1)
+2025-12-06 00:53:42,761 - INFO - Intentando búsqueda interactiva para: Black, no print
+2025-12-06 00:53:52,054 - INFO - Variantes procesadas: 14 (interactivas: 1)
+2025-12-06 00:54:00,355 - INFO - Intentando búsqueda interactiva para: Small  (MX$980.90)
+2025-12-06 00:54:00,628 - INFO - Intentando búsqueda interactiva para: Medium (MX$980.90)
+2025-12-06 00:54:00,901 - INFO - Intentando búsqueda interactiva para: Large  (MX$980.90 - MX$981.85)
+2025-12-06 00:54:01,107 - INFO - Intentando búsqueda interactiva para: XL  (MX$1,018.99)
+2025-12-06 00:54:01,296 - INFO - Intentando búsqueda interactiva para: 2XL  (MX$1,095.18)
+2025-12-06 00:54:02,015 - INFO - Intentando búsqueda interactiva para: Small  (MX$1,190.41)
+2025-12-06 00:54:02,378 - INFO - Intentando búsqueda interactiva para: Medium  (MX$1,190.41)
+2025-12-06 00:54:02,638 - INFO - Intentando búsqueda interactiva para: Large  (MX$1,190.41)
+2025-12-06 00:54:02,900 - INFO - Intentando búsqueda interactiva para: XL  (MX$1,228.50)
+2025-12-06 00:54:03,105 - INFO - Intentando búsqueda interactiva para: 2XL  (MX$1,304.69)
+2025-12-06 00:54:03,822 - INFO - Intentando búsqueda interactiva para: Youth S  (MX$419.02 - MX$961.85)
+2025-12-06 00:54:04,366 - INFO - Intentando búsqueda interactiva para: Youth M  (MX$961.85)
+2025-12-06 00:54:04,625 - INFO - Intentando búsqueda interactiva para: Youth L  (MX$961.85)
+2025-12-06 00:54:04,811 - INFO - Variantes procesadas: 13 (interactivas: 0)
+2025-12-06 00:54:15,658 - INFO - Intentando búsqueda interactiva para: Alemania
+2025-12-06 00:54:18,994 - INFO - Intentando búsqueda interactiva para: Australia
+2025-12-06 00:54:22,189 - INFO - Intentando búsqueda interactiva para: Canadá
+2025-12-06 00:54:25,245 - INFO - Intentando búsqueda interactiva para: España
+2025-12-06 00:54:28,138 - INFO - Intentando búsqueda interactiva para: Estados Unidos
+2025-12-06 00:54:31,784 - INFO - Intentando búsqueda interactiva para: Francia
+2025-12-06 00:54:35,331 - INFO - Intentando búsqueda interactiva para: Grecia
+2025-12-06 00:54:39,517 - INFO - Intentando búsqueda interactiva para: India
+2025-12-06 00:54:43,792 - INFO - Intentando búsqueda interactiva para: Irlanda
+2025-12-06 00:54:48,695 - INFO - Intentando búsqueda interactiva para: Italia
+2025-12-06 00:54:52,162 - WARNING - Intento 1 fallado para Italia: AttributeError
+2025-12-06 00:54:55,165 - WARNING - Navegador no responde, saltando búsqueda interactiva
+2025-12-06 00:54:55,676 - INFO - Intentando búsqueda interactiva para: Japón
+2025-12-06 00:54:55,679 - WARNING - Navegador no responde, saltando búsqueda interactiva
+2025-12-06 00:54:55,692 - INFO - Intentando búsqueda interactiva para: Nueva Zelanda
+2025-12-06 00:54:55,695 - WARNING - Navegador no responde, saltando búsqueda interactiva
+2025-12-06 00:54:55,709 - INFO - Intentando búsqueda interactiva para: Países Bajos
+2025-12-06 00:54:55,713 - WARNING - Navegador no responde, saltando búsqueda interactiva
+2025-12-06 00:54:55,731 - INFO - Intentando búsqueda interactiva para: Polonia
+2025-12-06 00:54:55,734 - WARNING - Navegador no responde, saltando búsqueda interactiva
+2025-12-06 00:54:55,739 - INFO - Variantes procesadas: 14 (interactivas: 0)
+2025-12-06 00:54:59,822 - WARNING - Error cargando producto (intento 1): Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=142.0.7444.176)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x764103
+	0x764144
+	0x56e71d
+	0x54c32d
+	0x5e329e
+	0x5fe749
+	0x5dc706
+	0x5ada30
+	0x5aed54
+	0x9d57b4
+	0x9d098a
+	0x78c392
+	0x77c4c8
+	0x78324d
+	0x76c478
+	0x76c63c
+	0x7567ca
+	0x76c4fcc9
+	0x774e82ae
+	0x774e827e
+
+2025-12-06 00:55:24,682 - INFO - Raspando página 1 de 1: https://www.etsy.com/mx/search?q=playeras&ref=search_bar&page=1
+2025-12-06 00:55:33,228 - INFO - Encontrados 64 productos en la página.
+2025-12-06 00:55:45,550 - INFO - Intentando búsqueda interactiva para: Black Plain No Print
+2025-12-06 00:55:55,146 - INFO - Variantes procesadas: 14 (interactivas: 1)
+2025-12-06 00:56:05,534 - INFO - Intentando búsqueda interactiva para: Black, no print
+2025-12-06 00:56:15,217 - INFO - Variantes procesadas: 14 (interactivas: 1)
+2025-12-06 00:56:22,459 - INFO - Intentando búsqueda interactiva para: Alemania
+2025-12-06 00:56:25,713 - INFO - Intentando búsqueda interactiva para: Australia
+2025-12-06 00:56:27,257 - WARNING - Intento 1 fallado para Australia: AttributeError
